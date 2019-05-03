@@ -5,6 +5,7 @@
 ## Algoritmos y Estructuras de Datos II (CE 2103)
 
 **Profesor:**
+
 Isaac Ramirez Herrera
 
 **Estudiantes:**
