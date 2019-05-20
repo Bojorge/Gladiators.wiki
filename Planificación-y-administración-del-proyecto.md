@@ -66,7 +66,7 @@ Servidor:
 Cliente:
 
 ``` 
-#### I. Historias de usuario por Criticalidad.
+#### II. Análisis de secuencia de usos.
 ```
 
 -Muy a menudo:
