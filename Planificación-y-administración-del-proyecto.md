@@ -90,11 +90,11 @@ Servidor:
 5. Como usuario quiero que genere individuos con atributos aleatorios para cada población.
 6. Como usuario quiero que se envíen las poblaciones de torres y gladiadores mediante una interfaz REST API al cliente.
 7. Como usuario quiero que se le aplique una función fitness a ambas poblaciones.
-10. Como usuario quiero que se envié la población de gladiadores a través de la zona de intimidación.
-11. Como usuario quiero que se genere una estadística del ranking de los individuos con mejor desempeño en la zona de intimidación y se envié al servidor.
 
 Cliente:
 8. Como usuario quiero recibir las poblaciones enviadas por el servidor.
+10. Como usuario quiero que se envié la población de gladiadores a través de la zona de intimidación.
+11. Como usuario quiero que se genere una estadística del ranking de los individuos con mejor desempeño en la zona de intimidación y se envié al servidor.
 
 -Rara vez:
 
