@@ -24,8 +24,6 @@ Historias de Usuario:
 13. Como usuario quiero que las torres ataquen, por medio de flechas, al gladiador según el alcance que estas posean.
 
 ### II. Distribución de historias de usuario por criticalidad y secuencia.
-```
-
 #### Historias de usuario por Criticalidad.
 
 - Alta:
