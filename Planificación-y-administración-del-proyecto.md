@@ -105,3 +105,47 @@ Jugador:
 Servidor:
 
 Cliente:
+
+```
+### III. Minimal System Spam.
+```
+
+
+```
+### IV. Plan de iteraciones en forma de desarrollo incremental.
+```
+
+```
+### V. Descomposición de cada user story en tareas.
+```
+
+i. jugador
+ * Accionar torres con el mouse
+ * Permitir tomar una torre con un click el mouse
+ * Permitir soltar la torre en la cuadricula con un click de mouse
+
+ii. servidor
+ * Creación de una población de gladiadores
+ * Asignación de atributos a cada gladiador
+ * Creación de una población de torres
+ * Asignación de atributos a cada torre
+ * Envió de poblaciones al cliente
+ * Recibir información del juego por parte del cliente
+ * Analizar las estadísticas del juego
+ * Realizar la función  de cruces genéticos aparir de las estadísticas analizadas
+ * Creación de nuevas poblaciones con los nuevos individuos producto de los cruces genéticos 
+ * Manejo de datos y comunicación mediante JSON
+
+iii. Cliente
+ * Solicitar y recibir las poblaciones enviadas por el servidor 
+ * Despejar la interfaz gráfica al jugador
+ * Mostrar gráficamente cada uno de los gladiadores de la población y ponerlas en la zona de intimidación
+ * Mostrar gráficamente una torre y colocarla según asigne el jugador la posición
+ * Hacer que el gladiador se mueva por la zona de intimidación
+ * Implementar las funciones de pathfinding a cada uno de los gladiadores
+ * Accionar las torres para que realicen los disparos una ves que los gladiadores entren en la zona de ataque de 
+   la torre
+ * Mostrar gráficamente las características de las torres y los gladiadores.
+ * Recolectar información del comportamiento de los gladiadores en el juego.
+ * Envió de la información obtenida al servidor
+ * Manejo de datos y comunicación mediante JSON
