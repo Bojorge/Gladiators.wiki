@@ -23,9 +23,10 @@ Historias de Usuario:
 12. Como usuario quiero que en la zona de intimidación los gladiadores puedan evadir las torres y sigan el camino hacia el coliseo.
 13. Como usuario quiero que las torres ataquen, por medio de flechas, al gladiador según el alcance que estas posean.
 
+```
 ### II. Distribución de historias de usuario por criticalidad y secuencia.
 #### Historias de usuario por Criticalidad.
-
+```
 - Alta:
 
 Jugador:
