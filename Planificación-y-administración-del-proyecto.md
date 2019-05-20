@@ -25,7 +25,7 @@ Historias de Usuario:
 
 ```
 ### II. Distribución de historias de usuario por criticalidad y secuencia.
-#### Historias de usuario por Criticalidad.
+#### I. Historias de usuario por Criticalidad.
 ```
 - Alta:
 
@@ -62,5 +62,46 @@ Jugador:
 3. Como usuario quiero ser notificado cuando el juego termine.
 
 Servidor: 
+
+Cliente:
+
+``` 
+#### I. Historias de usuario por Criticalidad.
+```
+
+-Muy a menudo:
+
+Jugador:
+1. Como usuario quiero tomar torres y colocarlas en la zona de intimidación.
+
+Servidor:
+
+Cliente:
+9. Como usuario quiero que se muestre la interfaz gráfica del juego.
+12. Como usuario quiero que en la zona de intimidación los gladiadores puedan evadir las torres y sigan el camino hacia el coliseo.
+13. Como usuario quiero que las torres ataquen, por medio de flechas, al gladiador según el alcance que estas posean.
+
+-A menudo:
+
+Jugador:
+
+Servidor:
+4. Como usuario quiero que genere una población de gladiadores y torres.
+5. Como usuario quiero que genere individuos con atributos aleatorios para cada población.
+6. Como usuario quiero que se envíen las poblaciones de torres y gladiadores mediante una interfaz REST API al cliente.
+7. Como usuario quiero que se le aplique una función fitness a ambas poblaciones.
+10. Como usuario quiero que se envié la población de gladiadores a través de la zona de intimidación.
+11. Como usuario quiero que se genere una estadística del ranking de los individuos con mejor desempeño en la zona de intimidación y se envié al servidor.
+
+Cliente:
+8. Como usuario quiero recibir las poblaciones enviadas por el servidor.
+
+-Rara vez:
+
+Jugador:
+2. Como usuario quiero ver las características de las torres.
+3. Como usuario quiero ser notificado cuando el juego termine.
+
+Servidor:
 
 Cliente:
