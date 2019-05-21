@@ -18,4 +18,6 @@ Adrián Trejos / 2018227322
 
 Manuel Bojorge / 2016093626
 
+Romario Ramirez / 2017185307
+
 _Primer Semestre 2019_
