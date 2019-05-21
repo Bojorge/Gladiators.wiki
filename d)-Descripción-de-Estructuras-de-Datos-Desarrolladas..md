@@ -1,4 +1,1 @@
-### BackTracking
-
-El metodo de backtrack recibe una matriz cuadrada de tamaño 20 que representa la cuadricula por donde pasaran los gladiadores. Los 1 en la matriz indican que la celda esta bloqueada y no se puede pasar por ahi.
-La matriz se recorre analizando en primer lugar si se puede ir en diagonal (de arriba hacia abajo y de izquierda a derecha), si no es posible analiza la posicion a la derecha y si esta tambien esta bloqueada se movera hacia abajo; si ningun movimiento de estos es posible empezara a regresarse por el camino que lleva recorrido. Para esto se usan dos listas, una en la que se guardan todas las posiciones por las que ha pasado y otra en la que se guarda el camino directo desde el inicio hasta el final sin que se deba devolver, esto ultimo es para bloquear en la matriz las celdas que no conducen a la solucion y poder implementar el backtracking
+.
