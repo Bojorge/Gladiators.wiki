@@ -61,11 +61,11 @@ Cliente:
 Jugador:
 3. Como usuario quiero ser notificado cuando el juego termine.
 
-Servidor: 
-
-Cliente:
-
 ``` 
+![]
+(https://github.com/Bojorge/Gladiators/blob/master/Tablas%20de%20historias%20de%20usuario/Estudio%20de%20Criticalidad.png)
+
+
 #### II. Análisis de secuencia de usos.
 ```
 
@@ -74,16 +74,12 @@ Cliente:
 Jugador:
 1. Como usuario quiero tomar torres y colocarlas en la zona de intimidación.
 
-Servidor:
-
 Cliente:
 9. Como usuario quiero que se muestre la interfaz gráfica del juego.
 12. Como usuario quiero que en la zona de intimidación los gladiadores puedan evadir las torres y sigan el camino hacia el coliseo.
 13. Como usuario quiero que las torres ataquen, por medio de flechas, al gladiador según el alcance que estas posean.
 
 -A menudo:
-
-Jugador:
 
 Servidor:
 4. Como usuario quiero que genere una población de gladiadores y torres.
@@ -102,16 +98,17 @@ Jugador:
 2. Como usuario quiero ver las características de las torres.
 3. Como usuario quiero ser notificado cuando el juego termine.
 
-Servidor:
-
-Cliente:
-
 ```
+![]
+(https://github.com/Bojorge/Gladiators/blob/master/Tablas%20de%20historias%20de%20usuario/Estudio%20de%20secuencia%20de%20uso.png)
+
+
 ### III. Minimal System Spam.
-```
+
+![]
+(https://github.com/Bojorge/Gladiators/blob/master/Tablas%20de%20historias%20de%20usuario/Minimal%20system%20span.png)
 
 
-```
 ### IV. Plan de iteraciones en forma de desarrollo incremental.
 ```
 
