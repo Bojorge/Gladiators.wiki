@@ -63,8 +63,7 @@ Jugador:
 
 ``` 
 
-![]
-(https://github.com/Bojorge/Gladiators/blob/master/Tablas%20de%20historias%20de%20usuario/Estudio%20de%20Criticalidad.png)
+![](https://github.com/Bojorge/Gladiators/blob/master/Tablas%20de%20historias%20de%20usuario/Estudio%20de%20Criticalidad.png)
 
 
 #### II. Análisis de secuencia de usos.
@@ -101,14 +100,12 @@ Jugador:
 
 ```
 
-![]
-(https://github.com/Bojorge/Gladiators/blob/master/Tablas%20de%20historias%20de%20usuario/Estudio%20de%20secuencia%20de%20uso.png)
+![](https://github.com/Bojorge/Gladiators/blob/master/Tablas%20de%20historias%20de%20usuario/Estudio%20de%20secuencia%20de%20uso.png)
 
 
 ### III. Minimal System Spam.
 
-![]
-(https://github.com/Bojorge/Gladiators/blob/master/Tablas%20de%20historias%20de%20usuario/Minimal%20system%20span.png)
+![](https://github.com/Bojorge/Gladiators/blob/master/Tablas%20de%20historias%20de%20usuario/Minimal%20system%20span.png)
 
 
 ### IV. Plan de iteraciones en forma de desarrollo incremental.
