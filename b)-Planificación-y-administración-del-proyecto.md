@@ -62,6 +62,7 @@ Jugador:
 3. Como usuario quiero ser notificado cuando el juego termine.
 
 ``` 
+
 ![]
 (https://github.com/Bojorge/Gladiators/blob/master/Tablas%20de%20historias%20de%20usuario/Estudio%20de%20Criticalidad.png)
 
@@ -99,6 +100,7 @@ Jugador:
 3. Como usuario quiero ser notificado cuando el juego termine.
 
 ```
+
 ![]
 (https://github.com/Bojorge/Gladiators/blob/master/Tablas%20de%20historias%20de%20usuario/Estudio%20de%20secuencia%20de%20uso.png)
 
@@ -110,9 +112,8 @@ Jugador:
 
 
 ### IV. Plan de iteraciones en forma de desarrollo incremental.
-```
 
-```
+
 ### V. Descomposición de cada user story en tareas.
 ```
 
@@ -146,3 +147,4 @@ iii. Cliente
  * Recolectar información del comportamiento de los gladiadores en el juego.
  * Envió de la información obtenida al servidor
  * Manejo de datos y comunicación mediante JSON
+```
